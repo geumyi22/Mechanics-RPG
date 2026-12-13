@@ -1,5 +1,14 @@
 # Mechanics RPG
 
+> **🏁 프로젝트 종결 / PROJECT CLOSED — 2026-12-14 (KST)**
+>
+> 소유자의 결정으로 이 프로젝트의 개발·기능 추가·유지보수·신규 배포를 종료합니다. 기존 소스·릴리스·문서·검증 기록은 역사 자료로 보존하며, 아래 로드맵과 미완료 항목은 활성 개발 계획이 아닙니다. 새로운 작업을 예정하지 않습니다.
+>
+> 기존 공개 Stable·Pre-release 및 로컬 TEST 이력은 그대로 보존합니다. v1.4.131 Stable 미게시·원본 미확보·실제 게임 E2E 미완료는 마지막 기록대로 남깁니다.
+>
+> Development has ended. Existing source, releases, and documentation remain available as historical records. No further releases or maintenance are planned.
+
+
 > **2026-11-18 저장소 점검:** GitHub `main/source/world`과 공개 Stable은 **v1.4.48**, 최신 공개 Pre-release는 **v1.4.118 TEST**입니다. 2026-10-24에 기록된 **v1.4.134 TEST**와 **v1.4.131 후보**는 별도 로컬 개발 이력이며, 현재 GitHub에 동일한 게임 소스·바이너리가 확인되지 않습니다. 따라서 **v1.4.131 Stable은 아직 배포되지 않았습니다.** 실제 Bedrock E2E와 외부 팩 호환성 역시 완료로 단정하지 않습니다.
 
 > **정리/복구 현황:** [2026-11-18 저장소 전체 점검·정리 후보·버전별 출처](docs/REPOSITORY-MAINTENANCE-20261118.md) · [2026-10-24 마지막 로컬 TEST 상태](docs/CURRENT-STATUS-v1.4.134-20261024.md) · [v1.4.131 Stable 작업 차단 사유](https://github.com/geumyi22/Mechanics-RPG/issues/13). 과거 버전 검증 근거는 문서와 Git 이력에 보존합니다.
